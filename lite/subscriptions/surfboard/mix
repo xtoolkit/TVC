@@ -11,12 +11,15 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
+❔XX | 🟢 | trojan | @ConfigsHUB | 16 = trojan, 56.228.1.76, 8054, password = bkod2kzcke1rgm5u, udp-delay = true, skip-cert-verify = false, sni = us.amazon.com, ws = false
 ❔XX | 🟢 | vmess | @yaney_01 | 4 = vmess, ddd47481-0d6f-08b9-7209-b0ddc0c5fa45.oneplus.pub, 80, username = 46cfcfe1-e450-459d-a3ab-9406011ab3eb, ws = true, tls = , vmess-aead = true, ws-path = /, ws-headers = Host:"tms.dingtalk.com", skip-cert-verify = true, tfo = false
 ❔XX | 🟢 | vmess | @Hope_Net | 10 = vmess, mci.mosi.mosipro.ml, 443, username = 3f197280-7b21-4f39-b763-4bb004e8021f, ws = true, tls = 1, vmess-aead = true, ws-path = /speedtest, ws-headers = Host:"Dusseldorf.kotick.site", skip-cert-verify = true, tfo = false
+❔XX | 🟢 | vmess | @FreakConfig | 8 = vmess, 172.67.153.127, 443, username = 80be2deb-3b27-4775-9bd1-7f2a2b9c261b, ws = true, tls = 1, vmess-aead = true, ws-path = /truth, ws-headers = Host:"www.windowsmsidownloads.com", skip-cert-verify = true, tfo = false
+❔XX | 🟢 | vmess | @FreakConfig | 9 = vmess, 188.114.96.2, 443, username = 80be2deb-3b27-4775-9bd1-7f2a2b9c261b, ws = true, tls = 1, vmess-aead = true, ws-path = /truth, ws-headers = Host:"www.windowsmsidownloads.com", skip-cert-verify = true, tfo = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @Hope_Net | 10
-URL-TEST = url-test,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @Hope_Net | 10
-FALLBACK = fallback,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @Hope_Net | 10
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | trojan | @ConfigsHUB | 16,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @Hope_Net | 10,❔XX | 🟢 | vmess | @FreakConfig | 8,❔XX | 🟢 | vmess | @FreakConfig | 9
+URL-TEST = url-test,❔XX | 🟢 | trojan | @ConfigsHUB | 16,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @Hope_Net | 10,❔XX | 🟢 | vmess | @FreakConfig | 8,❔XX | 🟢 | vmess | @FreakConfig | 9
+FALLBACK = fallback,❔XX | 🟢 | trojan | @ConfigsHUB | 16,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @Hope_Net | 10,❔XX | 🟢 | vmess | @FreakConfig | 8,❔XX | 🟢 | vmess | @FreakConfig | 9
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
