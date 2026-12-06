@@ -11,11 +11,11 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-❔XX | 🟢 | trojan | @ConfigsHUB | 16 = trojan, 56.228.1.76, 8054, password = bkod2kzcke1rgm5u, udp-delay = true, skip-cert-verify = false, sni = us.amazon.com, ws = false
+❔XX | 🔴 | trojan | @oneclickvpnkeys | 4 = trojan, 66.212.28.12, 8620, password = afb659e0-ffab-471e-b682-696f8c5b3c47, udp-delay = true, skip-cert-verify = false, sni = t07.emfast.top, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | trojan | @ConfigsHUB | 16
-URL-TEST = url-test,❔XX | 🟢 | trojan | @ConfigsHUB | 16
-FALLBACK = fallback,❔XX | 🟢 | trojan | @ConfigsHUB | 16
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @oneclickvpnkeys | 4
+URL-TEST = url-test,❔XX | 🔴 | trojan | @oneclickvpnkeys | 4
+FALLBACK = fallback,❔XX | 🔴 | trojan | @oneclickvpnkeys | 4
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
