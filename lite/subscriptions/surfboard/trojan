@@ -11,11 +11,12 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-🇺🇸US | 🔴 | trojan | @oneclickvpnkeys | 5 = trojan, 66.212.28.12, 8620, password = afb659e0-ffab-471e-b682-696f8c5b3c47, udp-delay = true, skip-cert-verify = false, sni = t07.emfast.top, ws = false
+🇸🇪SE | 🔴 | trojan | @oneclickvpnkeys | 3 = trojan, 77.216.138.73, 2083, password = 7b3109586b86483e3cfbe7acf298df37, udp-delay = true, skip-cert-verify = false, sni = v.bitfabric.cam, ws = false
+❔XX | 🔴 | trojan | @oneclickvpnkeys | 4 = trojan, sclass-c2.catcat321.com, 20003, password = ca71cf46-cebd-42f1-8c1f-42f60dac6246, udp-delay = true, skip-cert-verify = false, sni = hk.catxstar.com, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,🇺🇸US | 🔴 | trojan | @oneclickvpnkeys | 5
-URL-TEST = url-test,🇺🇸US | 🔴 | trojan | @oneclickvpnkeys | 5
-FALLBACK = fallback,🇺🇸US | 🔴 | trojan | @oneclickvpnkeys | 5
+MANUAL = select,URL-TEST,FALLBACK,🇸🇪SE | 🔴 | trojan | @oneclickvpnkeys | 3,❔XX | 🔴 | trojan | @oneclickvpnkeys | 4
+URL-TEST = url-test,🇸🇪SE | 🔴 | trojan | @oneclickvpnkeys | 3,❔XX | 🔴 | trojan | @oneclickvpnkeys | 4
+FALLBACK = fallback,🇸🇪SE | 🔴 | trojan | @oneclickvpnkeys | 3,❔XX | 🔴 | trojan | @oneclickvpnkeys | 4
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
