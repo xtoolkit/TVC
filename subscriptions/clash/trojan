@@ -118,39 +118,39 @@ dns:
     - "https://8.8.4.4/dns-query"
 
 proxies:
-  - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 1","type":"trojan","server":"sclass-c2.catcat321.com","port":20003,"udp":false,"password":"ca71cf46-cebd-42f1-8c1f-42f60dac6246","skip-cert-verify":true,"network":"tcp","client-fingerprint":"chrome"}
-  - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 4","type":"trojan","server":"132.243.223.7","port":443,"udp":false,"password":"RYu8qCUwDP80Ts6d36977u6o0ea1qb0U","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"fl.global-cdn.org"}
-  - {"name":"❔XX | 🟢 | trojan | @v2ray1_ng | 6","type":"trojan","server":"sclass-c2.catcat321.com","port":20003,"udp":false,"password":"ca71cf46-cebd-42f1-8c1f-42f60dac6246","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"hk.catxstar.com"}
-  - {"name":"❔XX | 🔴 | trojan | @ConfigsHUB | 10","type":"trojan","server":"ipfast.kingmna.com","port":443,"udp":false,"password":"6-FrR5YsfjfyNp6AIFZgcQ","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"cdn.akamai.steamstatic.com"}
+  - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 2","type":"trojan","server":"sclass-c2.catcat321.com","port":20003,"udp":false,"password":"ca71cf46-cebd-42f1-8c1f-42f60dac6246","skip-cert-verify":true,"network":"tcp","client-fingerprint":"chrome"}
+  - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 5","type":"trojan","server":"132.243.223.7","port":443,"udp":false,"password":"RYu8qCUwDP80Ts6d36977u6o0ea1qb0U","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"fl.global-cdn.org"}
+  - {"name":"❔XX | 🟢 | trojan | @v2ray1_ng | 7","type":"trojan","server":"sclass-c2.catcat321.com","port":20003,"udp":false,"password":"ca71cf46-cebd-42f1-8c1f-42f60dac6246","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"hk.catxstar.com"}
+  - {"name":"❔XX | 🟢 | trojan | @ConfigsHUB | 7","type":"trojan","server":"46.203.233.127","port":8446,"udp":false,"password":"Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"filesf1c9.static.tv-av.fun"}
 proxy-groups:
   - name: MANUAL
     type: select
     proxies:
       - URL-TEST
       - FALLBACK
-      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 1'
-      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 4'
-      - '❔XX | 🟢 | trojan | @v2ray1_ng | 6'
-      - '❔XX | 🔴 | trojan | @ConfigsHUB | 10'
+      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 2'
+      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 5'
+      - '❔XX | 🟢 | trojan | @v2ray1_ng | 7'
+      - '❔XX | 🟢 | trojan | @ConfigsHUB | 7'
   - name: URL-TEST
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 60
     tolerance: 50
     proxies:
-      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 1'
-      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 4'
-      - '❔XX | 🟢 | trojan | @v2ray1_ng | 6'
-      - '❔XX | 🔴 | trojan | @ConfigsHUB | 10'
+      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 2'
+      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 5'
+      - '❔XX | 🟢 | trojan | @v2ray1_ng | 7'
+      - '❔XX | 🟢 | trojan | @ConfigsHUB | 7'
   - name: FALLBACK
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 60
     proxies:
-      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 1'
-      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 4'
-      - '❔XX | 🟢 | trojan | @v2ray1_ng | 6'
-      - '❔XX | 🔴 | trojan | @ConfigsHUB | 10'
+      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 2'
+      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 5'
+      - '❔XX | 🟢 | trojan | @v2ray1_ng | 7'
+      - '❔XX | 🟢 | trojan | @ConfigsHUB | 7'
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
   - IP-CIDR,198.18.0.1/16,DIRECT,no-resolve
