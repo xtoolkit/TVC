@@ -11,14 +11,12 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-❔XX | 🔴 | trojan | @oneclickvpnkeys | 2 = trojan, sclass-c2.catcat321.com, 20003, password = ca71cf46-cebd-42f1-8c1f-42f60dac6246, udp-delay = true, skip-cert-verify = true, ws = false
-❔XX | 🔴 | trojan | @oneclickvpnkeys | 5 = trojan, 132.243.223.7, 443, password = RYu8qCUwDP80Ts6d36977u6o0ea1qb0U, udp-delay = true, skip-cert-verify = false, sni = fl.global-cdn.org, ws = false
-❔XX | 🟢 | trojan | @v2ray1_ng | 7 = trojan, sclass-c2.catcat321.com, 20003, password = ca71cf46-cebd-42f1-8c1f-42f60dac6246, udp-delay = true, skip-cert-verify = false, sni = hk.catxstar.com, ws = false
-❔XX | 🟢 | trojan | @ConfigsHUB | 7 = trojan, 46.203.233.127, 8446, password = Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF, udp-delay = true, skip-cert-verify = false, sni = filesf1c9.static.tv-av.fun, ws = false
+❔XX | 🔴 | trojan | @oneclickvpnkeys | 3 = trojan, sclass-c2.catcat321.com, 20003, password = ca71cf46-cebd-42f1-8c1f-42f60dac6246, udp-delay = true, skip-cert-verify = true, ws = false
+❔XX | 🟢 | trojan | @v2ray1_ng | 9 = trojan, sclass-c2.catcat321.com, 20003, password = ca71cf46-cebd-42f1-8c1f-42f60dac6246, udp-delay = true, skip-cert-verify = false, sni = hk.catxstar.com, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @oneclickvpnkeys | 2,❔XX | 🔴 | trojan | @oneclickvpnkeys | 5,❔XX | 🟢 | trojan | @v2ray1_ng | 7,❔XX | 🟢 | trojan | @ConfigsHUB | 7
-URL-TEST = url-test,❔XX | 🔴 | trojan | @oneclickvpnkeys | 2,❔XX | 🔴 | trojan | @oneclickvpnkeys | 5,❔XX | 🟢 | trojan | @v2ray1_ng | 7,❔XX | 🟢 | trojan | @ConfigsHUB | 7
-FALLBACK = fallback,❔XX | 🔴 | trojan | @oneclickvpnkeys | 2,❔XX | 🔴 | trojan | @oneclickvpnkeys | 5,❔XX | 🟢 | trojan | @v2ray1_ng | 7,❔XX | 🟢 | trojan | @ConfigsHUB | 7
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @oneclickvpnkeys | 3,❔XX | 🟢 | trojan | @v2ray1_ng | 9
+URL-TEST = url-test,❔XX | 🔴 | trojan | @oneclickvpnkeys | 3,❔XX | 🟢 | trojan | @v2ray1_ng | 9
+FALLBACK = fallback,❔XX | 🔴 | trojan | @oneclickvpnkeys | 3,❔XX | 🟢 | trojan | @v2ray1_ng | 9
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
