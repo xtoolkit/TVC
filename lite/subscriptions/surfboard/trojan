@@ -11,12 +11,12 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-🇫🇮FI | 🔴 | trojan | @oneclickvpnkeys | 5 = trojan, 132.243.223.7, 443, password = RYu8qCUwDP80Ts6d36977u6o0ea1qb0U, udp-delay = true, skip-cert-verify = false, sni = fl.global-cdn.org, ws = false
-❔XX | 🟢 | trojan | @v2ray1_ng | 7 = trojan, sclass-c2.catcat321.com, 20003, password = ca71cf46-cebd-42f1-8c1f-42f60dac6246, udp-delay = true, skip-cert-verify = false, sni = hk.catxstar.com, ws = false
+🇩🇪DE | 🔴 | trojan | @oneclickvpnkeys | 3 = trojan, sclass-c2.catcat321.com, 20003, password = ca71cf46-cebd-42f1-8c1f-42f60dac6246, udp-delay = true, skip-cert-verify = true, ws = false
+❔XX | 🟢 | trojan | @v2ray1_ng | 9 = trojan, sclass-c2.catcat321.com, 20003, password = ca71cf46-cebd-42f1-8c1f-42f60dac6246, udp-delay = true, skip-cert-verify = false, sni = hk.catxstar.com, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,🇫🇮FI | 🔴 | trojan | @oneclickvpnkeys | 5,❔XX | 🟢 | trojan | @v2ray1_ng | 7
-URL-TEST = url-test,🇫🇮FI | 🔴 | trojan | @oneclickvpnkeys | 5,❔XX | 🟢 | trojan | @v2ray1_ng | 7
-FALLBACK = fallback,🇫🇮FI | 🔴 | trojan | @oneclickvpnkeys | 5,❔XX | 🟢 | trojan | @v2ray1_ng | 7
+MANUAL = select,URL-TEST,FALLBACK,🇩🇪DE | 🔴 | trojan | @oneclickvpnkeys | 3,❔XX | 🟢 | trojan | @v2ray1_ng | 9
+URL-TEST = url-test,🇩🇪DE | 🔴 | trojan | @oneclickvpnkeys | 3,❔XX | 🟢 | trojan | @v2ray1_ng | 9
+FALLBACK = fallback,🇩🇪DE | 🔴 | trojan | @oneclickvpnkeys | 3,❔XX | 🟢 | trojan | @v2ray1_ng | 9
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL

@@ -11,13 +11,14 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-❔XX | 🟢 | vmess | @v2ray1_ng | 8 = vmess, vlesse.fsonwon.tech, 8080, username = 1100b632-d82f-4427-ae6b-608cbeb48d46, ws = true, tls = , vmess-aead = true, ws-path = /vmess, ws-headers = Host:"vlesse.fsonwon.tech", skip-cert-verify = true, tfo = false
+❔XX | 🟢 | vmess | @v2ray1_ng | 8 = vmess, www.windowssearchtools.com, 443, username = ba1116e2-8c2f-4e3d-8e50-c954360cf970, ws = true, tls = 1, vmess-aead = true, ws-path = /truth, ws-headers = Host:"", skip-cert-verify = true, tfo = false
 ❔XX | 🟢 | vmess | @yaney_01 | 4 = vmess, ddd47481-0d6f-08b9-7209-b0ddc0c5fa45.oneplus.pub, 80, username = 46cfcfe1-e450-459d-a3ab-9406011ab3eb, ws = true, tls = , vmess-aead = true, ws-path = /, ws-headers = Host:"tms.dingtalk.com", skip-cert-verify = true, tfo = false
+❔XX | 🟢 | vmess | @free1_vpn | 10 = vmess, vlesse.fsonwon.tech, 8080, username = 1100b632-d82f-4427-ae6b-608cbeb48d46, ws = true, tls = , vmess-aead = true, ws-path = /vmess, ws-headers = Host:"vlesse.fsonwon.tech", skip-cert-verify = true, tfo = false
 ❔XX | 🟢 | vmess | @Hope_Net | 8 = vmess, au-full.privateip.net, 443, username = 40d748ac-c130-42f0-ad3b-4eeb26c39e42, ws = true, tls = 1, vmess-aead = true, ws-path = /RACEVPN, ws-headers = Host:"", skip-cert-verify = true, tfo = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | vmess | @v2ray1_ng | 8,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @Hope_Net | 8
-URL-TEST = url-test,❔XX | 🟢 | vmess | @v2ray1_ng | 8,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @Hope_Net | 8
-FALLBACK = fallback,❔XX | 🟢 | vmess | @v2ray1_ng | 8,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @Hope_Net | 8
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | vmess | @v2ray1_ng | 8,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @free1_vpn | 10,❔XX | 🟢 | vmess | @Hope_Net | 8
+URL-TEST = url-test,❔XX | 🟢 | vmess | @v2ray1_ng | 8,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @free1_vpn | 10,❔XX | 🟢 | vmess | @Hope_Net | 8
+FALLBACK = fallback,❔XX | 🟢 | vmess | @v2ray1_ng | 8,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @free1_vpn | 10,❔XX | 🟢 | vmess | @Hope_Net | 8
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
