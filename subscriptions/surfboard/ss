@@ -11,10 +11,11 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
+❔XX | 🟢 | ss | @VmessProtocol | 1 = ss, 145.239.1.100, 8882, encrypt-method = aes-256-gcm, password = kDWvXYZoTBcGkC4
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK
-URL-TEST = url-test
-FALLBACK = fallback
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | ss | @VmessProtocol | 1
+URL-TEST = url-test,❔XX | 🟢 | ss | @VmessProtocol | 1
+FALLBACK = fallback,❔XX | 🟢 | ss | @VmessProtocol | 1
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
