@@ -120,27 +120,59 @@ dns:
     'RULE-SET:ir,ircidr,geoip:ir,+.ir,+.bonyan.co': ["217.218.155.155", "217.218.127.127", "https://dns.403.online/dns-query", "https://dns.shecan.ir/dns-query"]
 
 proxies:
-  - {"name":"❔XX | 🟢 | ss | @VmessProtocol | 1","type":"ss","server":"145.239.1.100","port":8882,"password":"kDWvXYZoTBcGkC4","cipher":"aes-256-gcm"}
+  - {"name":"❔XX | 🟢 | ss | @DeamNet_Proxy | 3","type":"ss","server":"66.163.125.120","port":19999,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
+  - {"name":"❔XX | 🟢 | ss | @DeamNet_Proxy | 4","type":"ss","server":"193.29.139.235","port":443,"password":"oZIoA69Q8yhcQV8ka3Pa3A","cipher":"chacha20-ietf-poly1305"}
+  - {"name":"❔XX | 🟢 | ss | @DeamNet_Proxy | 5","type":"ss","server":"15.204.246.107","port":8888,"password":"Y6R9pAtvxxzmGC","cipher":"aes-256-gcm"}
+  - {"name":"❔XX | 🟢 | ss | @DeamNet_Proxy | 15","type":"ss","server":"23.166.88.189","port":19999,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
+  - {"name":"❔XX | 🟢 | ss | @DeamNet_Proxy | 16","type":"ss","server":"193.29.139.234","port":8080,"password":"4a2rfixophdjffa8KVA4Aa","cipher":"chacha20-ietf-poly1305"}
+  - {"name":"❔XX | 🟢 | ss | @DeamNet_Proxy | 17","type":"ss","server":"79.137.99.183","port":19999,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
+  - {"name":"❔XX | 🟢 | ss | @DeamNet_Proxy | 19","type":"ss","server":"193.29.139.147","port":8080,"password":"k1dBOmOB4oqi7Ump37a1bQ","cipher":"chacha20-ietf-poly1305"}
+  - {"name":"❔XX | 🟢 | ss | @VmessProtocol | 3","type":"ss","server":"202.50.253.81","port":19999,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
+  - {"name":"❔XX | 🟢 | ss | @VmessProtocol | 5","type":"ss","server":"145.239.1.100","port":8882,"password":"kDWvXYZoTBcGkC4","cipher":"aes-256-gcm"}
 proxy-groups:
   - name: MANUAL
     type: select
     proxies:
       - URL-TEST
       - FALLBACK
-      - '❔XX | 🟢 | ss | @VmessProtocol | 1'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 3'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 4'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 5'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 15'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 16'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 17'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 19'
+      - '❔XX | 🟢 | ss | @VmessProtocol | 3'
+      - '❔XX | 🟢 | ss | @VmessProtocol | 5'
   - name: URL-TEST
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 60
     tolerance: 50
     proxies:
-      - '❔XX | 🟢 | ss | @VmessProtocol | 1'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 3'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 4'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 5'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 15'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 16'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 17'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 19'
+      - '❔XX | 🟢 | ss | @VmessProtocol | 3'
+      - '❔XX | 🟢 | ss | @VmessProtocol | 5'
   - name: FALLBACK
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 60
     proxies:
-      - '❔XX | 🟢 | ss | @VmessProtocol | 1'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 3'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 4'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 5'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 15'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 16'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 17'
+      - '❔XX | 🟢 | ss | @DeamNet_Proxy | 19'
+      - '❔XX | 🟢 | ss | @VmessProtocol | 3'
+      - '❔XX | 🟢 | ss | @VmessProtocol | 5'
 rule-providers:
   ir: {type: http, format: text, behavior: domain, path: ./ruleset/ir.txt, url: https://github.com/chocolate4u/Iran-clash-rules/releases/latest/download/ir.txt, interval: 86400}
   ads: {type: http, format: text, behavior: domain, path: ./ruleset/ads.txt, url: https://github.com/chocolate4u/Iran-clash-rules/releases/latest/download/ads.txt, interval: 86400}
