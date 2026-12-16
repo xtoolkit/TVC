@@ -11,12 +11,14 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-🇺🇸US | 🔴 | trojan | @oneclickvpnkeys | 7 = trojan, 154.23.160.126, 8444, password = 7791bb300c8e7840b29e95b062148425, udp-delay = true, skip-cert-verify = true, ws = false
+❔XX | 🟢 | ss | @DeamNet_Proxy | 19 = ss, 193.29.139.147, 8080, encrypt-method = chacha20-ietf-poly1305, password = k1dBOmOB4oqi7Ump37a1bQ
+🇩🇪DE | 🔴 | trojan | @oneclickvpnkeys | 4 = trojan, 217.217.222.230, 20003, password = ca71cf46-cebd-42f1-8c1f-42f60dac6246, udp-delay = true, skip-cert-verify = false, sni = hk.catxstar.com, ws = false
+❔XX | 🟢 | vmess | @v2ray1_ng | 9 = vmess, 172.67.156.121, 443, username = e70a5b70-f63c-4450-af8b-94990cdf80c0, ws = true, tls = 1, vmess-aead = true, ws-path = /truth, ws-headers = Host:"www.gptcloudai.com", skip-cert-verify = true, tfo = false
 ❔XX | 🟢 | vmess | @yaney_01 | 4 = vmess, ddd47481-0d6f-08b9-7209-b0ddc0c5fa45.oneplus.pub, 80, username = 46cfcfe1-e450-459d-a3ab-9406011ab3eb, ws = true, tls = , vmess-aead = true, ws-path = /, ws-headers = Host:"tms.dingtalk.com", skip-cert-verify = true, tfo = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,🇺🇸US | 🔴 | trojan | @oneclickvpnkeys | 7,❔XX | 🟢 | vmess | @yaney_01 | 4
-URL-TEST = url-test,🇺🇸US | 🔴 | trojan | @oneclickvpnkeys | 7,❔XX | 🟢 | vmess | @yaney_01 | 4
-FALLBACK = fallback,🇺🇸US | 🔴 | trojan | @oneclickvpnkeys | 7,❔XX | 🟢 | vmess | @yaney_01 | 4
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | ss | @DeamNet_Proxy | 19,🇩🇪DE | 🔴 | trojan | @oneclickvpnkeys | 4,❔XX | 🟢 | vmess | @v2ray1_ng | 9,❔XX | 🟢 | vmess | @yaney_01 | 4
+URL-TEST = url-test,❔XX | 🟢 | ss | @DeamNet_Proxy | 19,🇩🇪DE | 🔴 | trojan | @oneclickvpnkeys | 4,❔XX | 🟢 | vmess | @v2ray1_ng | 9,❔XX | 🟢 | vmess | @yaney_01 | 4
+FALLBACK = fallback,❔XX | 🟢 | ss | @DeamNet_Proxy | 19,🇩🇪DE | 🔴 | trojan | @oneclickvpnkeys | 4,❔XX | 🟢 | vmess | @v2ray1_ng | 9,❔XX | 🟢 | vmess | @yaney_01 | 4
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
