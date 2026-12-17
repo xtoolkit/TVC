@@ -12,12 +12,13 @@ enhanced-mode-by-rule = true
 [Proxy]
 DIRECT = direct
 🇯🇵JP | 🟢 | ss | @DeamNet_Proxy | 18 = ss, 84.247.155.196, 443, encrypt-method = aes-256-gcm, password = 3eOFeNssde7PYYMv
-🇯🇵JP | 🟢 | vmess | @DeamNet_Proxy | 19 = vmess, 172.111.146.64, 80, username = 05b8c783-7f59-47f9-9923-06a465679f6a, ws = true, tls = , vmess-aead = true, ws-path = /vmess/, ws-headers = Host:"", skip-cert-verify = true, tfo = false
+❔XX | 🟢 | vmess | @DeamNet_Proxy | 19 = vmess, 172.111.146.64, 80, username = 05b8c783-7f59-47f9-9923-06a465679f6a, ws = true, tls = , vmess-aead = true, ws-path = /vmess/, ws-headers = Host:"", skip-cert-verify = true, tfo = false
+❔XX | 🟢 | ss | @VmessProtocol | 14 = ss, 145.239.1.100, 8882, encrypt-method = aes-256-gcm, password = kDWvXYZoTBcGkC4
 ❔XX | 🟢 | vmess | @yaney_01 | 4 = vmess, ddd47481-0d6f-08b9-7209-b0ddc0c5fa45.oneplus.pub, 80, username = 46cfcfe1-e450-459d-a3ab-9406011ab3eb, ws = true, tls = , vmess-aead = true, ws-path = /, ws-headers = Host:"tms.dingtalk.com", skip-cert-verify = true, tfo = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,🇯🇵JP | 🟢 | ss | @DeamNet_Proxy | 18,🇯🇵JP | 🟢 | vmess | @DeamNet_Proxy | 19,❔XX | 🟢 | vmess | @yaney_01 | 4
-URL-TEST = url-test,🇯🇵JP | 🟢 | ss | @DeamNet_Proxy | 18,🇯🇵JP | 🟢 | vmess | @DeamNet_Proxy | 19,❔XX | 🟢 | vmess | @yaney_01 | 4
-FALLBACK = fallback,🇯🇵JP | 🟢 | ss | @DeamNet_Proxy | 18,🇯🇵JP | 🟢 | vmess | @DeamNet_Proxy | 19,❔XX | 🟢 | vmess | @yaney_01 | 4
+MANUAL = select,URL-TEST,FALLBACK,🇯🇵JP | 🟢 | ss | @DeamNet_Proxy | 18,❔XX | 🟢 | vmess | @DeamNet_Proxy | 19,❔XX | 🟢 | ss | @VmessProtocol | 14,❔XX | 🟢 | vmess | @yaney_01 | 4
+URL-TEST = url-test,🇯🇵JP | 🟢 | ss | @DeamNet_Proxy | 18,❔XX | 🟢 | vmess | @DeamNet_Proxy | 19,❔XX | 🟢 | ss | @VmessProtocol | 14,❔XX | 🟢 | vmess | @yaney_01 | 4
+FALLBACK = fallback,🇯🇵JP | 🟢 | ss | @DeamNet_Proxy | 18,❔XX | 🟢 | vmess | @DeamNet_Proxy | 19,❔XX | 🟢 | ss | @VmessProtocol | 14,❔XX | 🟢 | vmess | @yaney_01 | 4
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
