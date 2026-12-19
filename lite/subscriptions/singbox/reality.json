@@ -108,13 +108,15 @@
                 "URL-TEST",
                 "🇹🇷TR | 🔴 | vless | @shh_proxy | 14",
                 "🇫🇷FR | 🟢 | vless | @rxv2ray | 18",
+                "🇺🇸US | 🟢 | vless | @V2rayCollector | 36",
                 "🇵🇱PL | 🟢 | vless | @Outline_Vpn | 15",
                 "🇳🇿NZ | 🟢 | vless | @Outline_Vpn | 16",
+                "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 4",
                 "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 5",
-                "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 6",
                 "❔XX | 🟢 | vless | @v2ray1_ng | 11",
+                "❔XX | 🟢 | vless | @lrnbymaa | 26",
                 "❔XX | 🟢 | vless | @lrnbymaa | 27",
-                "❔XX | 🟢 | vless | @ConfigsHUB | 12",
+                "❔XX | 🟢 | vless | @ConfigsHUB | 3",
                 "❔XX | 🔴 | vless | @Capital_NET | 44",
                 "❔XX | 🔴 | vless | @Capital_NET | 45",
                 "❔XX | 🟢 | vless | @Capoit | 15",
@@ -135,13 +137,15 @@
             "outbounds": [
                 "🇹🇷TR | 🔴 | vless | @shh_proxy | 14",
                 "🇫🇷FR | 🟢 | vless | @rxv2ray | 18",
+                "🇺🇸US | 🟢 | vless | @V2rayCollector | 36",
                 "🇵🇱PL | 🟢 | vless | @Outline_Vpn | 15",
                 "🇳🇿NZ | 🟢 | vless | @Outline_Vpn | 16",
+                "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 4",
                 "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 5",
-                "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 6",
                 "❔XX | 🟢 | vless | @v2ray1_ng | 11",
+                "❔XX | 🟢 | vless | @lrnbymaa | 26",
                 "❔XX | 🟢 | vless | @lrnbymaa | 27",
-                "❔XX | 🟢 | vless | @ConfigsHUB | 12",
+                "❔XX | 🟢 | vless | @ConfigsHUB | 3",
                 "❔XX | 🔴 | vless | @Capital_NET | 44",
                 "❔XX | 🔴 | vless | @Capital_NET | 45",
                 "❔XX | 🟢 | vless | @Capoit | 15",
@@ -234,6 +238,35 @@
             }
         },
         {
+            "tag": "🇺🇸US | 🟢 | vless | @V2rayCollector | 36",
+            "type": "vless",
+            "server": "cdn-usa.peregrine-sub.net",
+            "server_port": 25323,
+            "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            },
+            "tls": {
+                "enabled": true,
+                "server_name": "cdn-usa.peregrine-sub.net",
+                "insecure": true,
+                "disable_sni": false,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "firefox"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4",
+                    "short_id": "9b4f3c3936a17085"
+                }
+            }
+        },
+        {
             "tag": "🇵🇱PL | 🟢 | vless | @Outline_Vpn | 15",
             "type": "vless",
             "server": "191.217.253.12",
@@ -292,6 +325,35 @@
             }
         },
         {
+            "tag": "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 4",
+            "type": "vless",
+            "server": "5.34.177.164",
+            "server_port": 443,
+            "uuid": "ca678d26-5435-4d13-b378-06c4c3b070ff",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            },
+            "tls": {
+                "enabled": true,
+                "server_name": "gateway.icloud.com",
+                "insecure": true,
+                "disable_sni": false,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": null
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA",
+                    "short_id": "b2efed6d157e7bb0"
+                }
+            }
+        },
+        {
             "tag": "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 5",
             "type": "vless",
             "server": "62.210.91.10",
@@ -317,35 +379,6 @@
                     "enabled": true,
                     "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
                     "short_id": "01"
-                }
-            }
-        },
-        {
-            "tag": "❔XX | 🟢 | vless | @v2rayNG_Matsuri | 6",
-            "type": "vless",
-            "server": "78.232.128.63",
-            "server_port": 443,
-            "uuid": "1344c9eb-e1ca-460c-904e-1c83c3f9b97d",
-            "flow": "xtls-rprx-vision",
-            "packet_encoding": "xudp",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
-            },
-            "tls": {
-                "enabled": true,
-                "server_name": "www.microsoft.com",
-                "insecure": true,
-                "disable_sni": false,
-                "utls": {
-                    "enabled": true,
-                    "fingerprint": "chrome"
-                },
-                "reality": {
-                    "enabled": true,
-                    "public_key": "E11yZt9GgRLgsRtzcIU3bgP2RRIf-A_bDEcEGGZPLQk",
-                    "short_id": "6c0edf2c"
                 }
             }
         },
@@ -379,6 +412,35 @@
             }
         },
         {
+            "tag": "❔XX | 🟢 | vless | @lrnbymaa | 26",
+            "type": "vless",
+            "server": "78.232.128.63",
+            "server_port": 443,
+            "uuid": "1344c9eb-e1ca-460c-904e-1c83c3f9b97d",
+            "flow": "xtls-rprx-vision",
+            "packet_encoding": "xudp",
+            "multiplex": {
+                "enabled": false,
+                "protocol": "smux",
+                "max_streams": 32
+            },
+            "tls": {
+                "enabled": true,
+                "server_name": "www.microsoft.com",
+                "insecure": true,
+                "disable_sni": false,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
+                },
+                "reality": {
+                    "enabled": true,
+                    "public_key": "E11yZt9GgRLgsRtzcIU3bgP2RRIf-A_bDEcEGGZPLQk",
+                    "short_id": "6c0edf2c"
+                }
+            }
+        },
+        {
             "tag": "❔XX | 🟢 | vless | @lrnbymaa | 27",
             "type": "vless",
             "server": "51.158.206.26",
@@ -408,11 +470,11 @@
             }
         },
         {
-            "tag": "❔XX | 🟢 | vless | @ConfigsHUB | 12",
+            "tag": "❔XX | 🟢 | vless | @ConfigsHUB | 3",
             "type": "vless",
-            "server": "94.183.234.245",
-            "server_port": 443,
-            "uuid": "5de0c218-0138-45d8-94d2-c2c3f37a1a6d",
+            "server": "178.93.212.142",
+            "server_port": 52014,
+            "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
             "flow": "xtls-rprx-vision",
             "packet_encoding": "xudp",
             "multiplex": {
@@ -422,17 +484,17 @@
             },
             "tls": {
                 "enabled": true,
-                "server_name": "www.bing.com",
+                "server_name": "cloudflare.com",
                 "insecure": true,
                 "disable_sni": false,
                 "utls": {
                     "enabled": true,
-                    "fingerprint": "qq"
+                    "fingerprint": "firefox"
                 },
                 "reality": {
                     "enabled": true,
-                    "public_key": "tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc",
-                    "short_id": "7f1e29593aa94ad1"
+                    "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+                    "short_id": "d4b7e8c1a9f2b3e5"
                 }
             }
         },
