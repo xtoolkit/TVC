@@ -13,11 +13,10 @@ enhanced-mode-by-rule = true
 DIRECT = direct
 🇺🇸US | 🟢 | ss | @DeamNet_Proxy | 18 = ss, 38.22.17.139, 19999, encrypt-method = aes-256-gcm, password = ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 ❔XX | 🟢 | vmess | @yaney_01 | 4 = vmess, ddd47481-0d6f-08b9-7209-b0ddc0c5fa45.oneplus.pub, 80, username = 46cfcfe1-e450-459d-a3ab-9406011ab3eb, ws = true, tls = , vmess-aead = true, ws-path = /, ws-headers = Host:"tms.dingtalk.com", skip-cert-verify = true, tfo = false
-❔XX | 🟢 | vmess | @FreakConfig | 14 = vmess, 172.111.146.64, 80, username = 05b8c783-7f59-47f9-9923-06a465679f6a, ws = true, tls = , vmess-aead = true, ws-path = /vmess/, ws-headers = Host:"", skip-cert-verify = true, tfo = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,🇺🇸US | 🟢 | ss | @DeamNet_Proxy | 18,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @FreakConfig | 14
-URL-TEST = url-test,🇺🇸US | 🟢 | ss | @DeamNet_Proxy | 18,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @FreakConfig | 14
-FALLBACK = fallback,🇺🇸US | 🟢 | ss | @DeamNet_Proxy | 18,❔XX | 🟢 | vmess | @yaney_01 | 4,❔XX | 🟢 | vmess | @FreakConfig | 14
+MANUAL = select,URL-TEST,FALLBACK,🇺🇸US | 🟢 | ss | @DeamNet_Proxy | 18,❔XX | 🟢 | vmess | @yaney_01 | 4
+URL-TEST = url-test,🇺🇸US | 🟢 | ss | @DeamNet_Proxy | 18,❔XX | 🟢 | vmess | @yaney_01 | 4
+FALLBACK = fallback,🇺🇸US | 🟢 | ss | @DeamNet_Proxy | 18,❔XX | 🟢 | vmess | @yaney_01 | 4
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
