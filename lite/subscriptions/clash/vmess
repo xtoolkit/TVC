@@ -118,9 +118,10 @@ dns:
     - "https://8.8.4.4/dns-query"
 
 proxies:
-  - {"name":"❔XX | 🟢 | vmess | @v2ray_outlineir | 0","type":"vmess","server":"146.59.147.250","port":"29776","cipher":"auto","uuid":"82447abf-dcb9-408a-9ca6-79e0a7698d08","alterId":"0","tls":false,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"❔XX | 🟢 | vmess | @mftizi | 17","type":"vmess","server":"183.236.51.23","port":"53002","cipher":"auto","uuid":"418048af-a293-4b99-9b0c-98ca3580dd24","alterId":"64","tls":false,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"❔XX | 🟢 | vmess | @DeamNet_Proxy | 17","type":"vmess","server":"57.129.132.223","port":"80","cipher":"auto","uuid":"a25cbf11-2908-4a1b-a3a8-9a571777dca3","alterId":"0","tls":false,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/vmess/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET","headers":{"host":"google.com"}}}
+  - {"name":"🇫🇷FR | 🟢 | vmess | @v2ray_outlineir | 0","type":"vmess","server":"146.59.147.250","port":"29776","cipher":"auto","uuid":"82447abf-dcb9-408a-9ca6-79e0a7698d08","alterId":"0","tls":false,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"🇨🇳CN | 🟢 | vmess | @mftizi | 17","type":"vmess","server":"183.236.51.23","port":"53002","cipher":"auto","uuid":"418048af-a293-4b99-9b0c-98ca3580dd24","alterId":"64","tls":false,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"❔XX | 🟢 | vmess | @DeamNet_Proxy | 18","type":"vmess","server":"217.142.138.61","port":"80","cipher":"auto","uuid":"ac1b933d-afff-4487-93ef-f57130a55dff","alterId":"0","tls":false,"skip-cert-verify":true,"network":"raw"}
+  - {"name":"❔XX | 🟢 | vmess | @ConfigsHUB | 8","type":"vmess","server":"planb.mojcn.com.linuxlh.xin","port":16622,"cipher":"auto","uuid":"8ed52c4d-1fe1-4c08-b46f-ca8eb2729cb9","alterId":0,"tls":false,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"f406e32143bc023a8819a6335733f851.mobgslb.tbcache.com"}}}
   - {"name":"❔XX | 🟢 | vmess | @yaney_01 | 4","type":"vmess","server":"ddd47481-0d6f-08b9-7209-b0ddc0c5fa45.oneplus.pub","port":"80","cipher":"auto","uuid":"46cfcfe1-e450-459d-a3ab-9406011ab3eb","alterId":"0","tls":false,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"tms.dingtalk.com"}}}
 proxy-groups:
   - name: MANUAL
@@ -128,9 +129,10 @@ proxy-groups:
     proxies:
       - URL-TEST
       - FALLBACK
-      - '❔XX | 🟢 | vmess | @v2ray_outlineir | 0'
-      - '❔XX | 🟢 | vmess | @mftizi | 17'
-      - '❔XX | 🟢 | vmess | @DeamNet_Proxy | 17'
+      - '🇫🇷FR | 🟢 | vmess | @v2ray_outlineir | 0'
+      - '🇨🇳CN | 🟢 | vmess | @mftizi | 17'
+      - '❔XX | 🟢 | vmess | @DeamNet_Proxy | 18'
+      - '❔XX | 🟢 | vmess | @ConfigsHUB | 8'
       - '❔XX | 🟢 | vmess | @yaney_01 | 4'
   - name: URL-TEST
     type: url-test
@@ -138,18 +140,20 @@ proxy-groups:
     interval: 60
     tolerance: 50
     proxies:
-      - '❔XX | 🟢 | vmess | @v2ray_outlineir | 0'
-      - '❔XX | 🟢 | vmess | @mftizi | 17'
-      - '❔XX | 🟢 | vmess | @DeamNet_Proxy | 17'
+      - '🇫🇷FR | 🟢 | vmess | @v2ray_outlineir | 0'
+      - '🇨🇳CN | 🟢 | vmess | @mftizi | 17'
+      - '❔XX | 🟢 | vmess | @DeamNet_Proxy | 18'
+      - '❔XX | 🟢 | vmess | @ConfigsHUB | 8'
       - '❔XX | 🟢 | vmess | @yaney_01 | 4'
   - name: FALLBACK
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 60
     proxies:
-      - '❔XX | 🟢 | vmess | @v2ray_outlineir | 0'
-      - '❔XX | 🟢 | vmess | @mftizi | 17'
-      - '❔XX | 🟢 | vmess | @DeamNet_Proxy | 17'
+      - '🇫🇷FR | 🟢 | vmess | @v2ray_outlineir | 0'
+      - '🇨🇳CN | 🟢 | vmess | @mftizi | 17'
+      - '❔XX | 🟢 | vmess | @DeamNet_Proxy | 18'
+      - '❔XX | 🟢 | vmess | @ConfigsHUB | 8'
       - '❔XX | 🟢 | vmess | @yaney_01 | 4'
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
