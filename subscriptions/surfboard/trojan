@@ -11,11 +11,11 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-❔XX | 🔴 | trojan | @VmessProtocol | 0 = trojan, proxy.csctvawtfagent.com, 443, password = SvCfTrojanbcdd0a945ddc, udp-delay = true, skip-cert-verify = false, sni = proxy.csctvawtfagent.com, ws = false
+❔XX | 🔴 | trojan | @VmessProtocol | 2 = trojan, proxy.csctvawtfagent.com, 443, password = SvCfTrojanbcdd0a945ddc, udp-delay = true, skip-cert-verify = false, sni = proxy.csctvawtfagent.com, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @VmessProtocol | 0
-URL-TEST = url-test,❔XX | 🔴 | trojan | @VmessProtocol | 0
-FALLBACK = fallback,❔XX | 🔴 | trojan | @VmessProtocol | 0
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @VmessProtocol | 2
+URL-TEST = url-test,❔XX | 🔴 | trojan | @VmessProtocol | 2
+FALLBACK = fallback,❔XX | 🔴 | trojan | @VmessProtocol | 2
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
