@@ -106,14 +106,16 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "❔XX | 🟢 | ss | @VmessProtocol | 14"
+                "❔XX | 🟢 | ss | @VmessProtocol | 14",
+                "❔XX | 🟢 | ss | @VmessProtocol | 15"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "❔XX | 🟢 | ss | @VmessProtocol | 14"
+                "❔XX | 🟢 | ss | @VmessProtocol | 14",
+                "❔XX | 🟢 | ss | @VmessProtocol | 15"
             ],
             "url": "https:\/\/www.gstatic.com\/generate_204",
             "interval": "3m",
@@ -137,6 +139,16 @@
         },
         {
             "tag": "❔XX | 🟢 | ss | @VmessProtocol | 14",
+            "type": "shadowsocks",
+            "server": "89.40.166.9",
+            "server_port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+            "plugin": "",
+            "plugin_opts": ""
+        },
+        {
+            "tag": "❔XX | 🟢 | ss | @VmessProtocol | 15",
             "type": "shadowsocks",
             "server": "188.191.111.19",
             "server_port": 19999,
