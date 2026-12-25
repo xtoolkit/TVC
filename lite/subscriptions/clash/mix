@@ -121,10 +121,8 @@ proxies:
   - {"name":"🇫🇷FR | 🟢 | vmess | @v2ray_outlineir | 0","type":"vmess","server":"146.59.147.250","port":"29776","cipher":"auto","uuid":"82447abf-dcb9-408a-9ca6-79e0a7698d08","alterId":"0","tls":false,"skip-cert-verify":true,"network":"tcp"}
   - {"name":"🇨🇳CN | 🟢 | vmess | @mftizi | 17","type":"vmess","server":"183.236.51.23","port":"53002","cipher":"auto","uuid":"418048af-a293-4b99-9b0c-98ca3580dd24","alterId":"64","tls":false,"skip-cert-verify":true,"network":"tcp"}
   - {"name":"🇸🇬SG | 🟢 | ss | @DeamNet_Proxy | 18","type":"ss","server":"149.88.106.73","port":19999,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
-  - {"name":"❔XX | 🟢 | vmess | @ConfigsHUB | 12","type":"vmess","server":"185.164.175.51","port":"11371","cipher":"auto","uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":"0","tls":true,"skip-cert-verify":true,"network":"tcp"}
+  - {"name":"❔XX | 🔴 | trojan | @VmessProtocol | 17","type":"trojan","server":"proxy.csctvawtfagent.com","port":443,"udp":false,"password":"SvCfTrojanbcdd0a945ddc","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"proxy.csctvawtfagent.com"}
   - {"name":"❔XX | 🟢 | vmess | @yaney_01 | 4","type":"vmess","server":"ddd47481-0d6f-08b9-7209-b0ddc0c5fa45.oneplus.pub","port":"80","cipher":"auto","uuid":"46cfcfe1-e450-459d-a3ab-9406011ab3eb","alterId":"0","tls":false,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/","headers":{"host":"tms.dingtalk.com"}}}
-  - {"name":"❔XX | 🟢 | vmess | @FreakConfig | 6","type":"vmess","server":"38.110.1.246","port":"18000","cipher":"auto","uuid":"f8c8dc3d-0d37-46b0-8b34-a7232882fcfe","alterId":"0","tls":false,"skip-cert-verify":true,"network":"tcp"}
-  - {"name":"❔XX | 🟢 | vmess | @nofiltering2 | 21","type":"vmess","server":"172.67.190.164","port":"443","cipher":"auto","uuid":"6a89a215-22bf-4bd7-9642-b95b2e09583a","alterId":"0","tls":true,"skip-cert-verify":true,"network":"ws","ws-opts":{"path":"/hls/cctv5phd.m3u8","headers":{"host":"guanwang.awsno.com"}}}
 proxy-groups:
   - name: MANUAL
     type: select
@@ -134,10 +132,8 @@ proxy-groups:
       - '🇫🇷FR | 🟢 | vmess | @v2ray_outlineir | 0'
       - '🇨🇳CN | 🟢 | vmess | @mftizi | 17'
       - '🇸🇬SG | 🟢 | ss | @DeamNet_Proxy | 18'
-      - '❔XX | 🟢 | vmess | @ConfigsHUB | 12'
+      - '❔XX | 🔴 | trojan | @VmessProtocol | 17'
       - '❔XX | 🟢 | vmess | @yaney_01 | 4'
-      - '❔XX | 🟢 | vmess | @FreakConfig | 6'
-      - '❔XX | 🟢 | vmess | @nofiltering2 | 21'
   - name: URL-TEST
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -147,10 +143,8 @@ proxy-groups:
       - '🇫🇷FR | 🟢 | vmess | @v2ray_outlineir | 0'
       - '🇨🇳CN | 🟢 | vmess | @mftizi | 17'
       - '🇸🇬SG | 🟢 | ss | @DeamNet_Proxy | 18'
-      - '❔XX | 🟢 | vmess | @ConfigsHUB | 12'
+      - '❔XX | 🔴 | trojan | @VmessProtocol | 17'
       - '❔XX | 🟢 | vmess | @yaney_01 | 4'
-      - '❔XX | 🟢 | vmess | @FreakConfig | 6'
-      - '❔XX | 🟢 | vmess | @nofiltering2 | 21'
   - name: FALLBACK
     type: fallback
     url: http://www.gstatic.com/generate_204
@@ -159,10 +153,8 @@ proxy-groups:
       - '🇫🇷FR | 🟢 | vmess | @v2ray_outlineir | 0'
       - '🇨🇳CN | 🟢 | vmess | @mftizi | 17'
       - '🇸🇬SG | 🟢 | ss | @DeamNet_Proxy | 18'
-      - '❔XX | 🟢 | vmess | @ConfigsHUB | 12'
+      - '❔XX | 🔴 | trojan | @VmessProtocol | 17'
       - '❔XX | 🟢 | vmess | @yaney_01 | 4'
-      - '❔XX | 🟢 | vmess | @FreakConfig | 6'
-      - '❔XX | 🟢 | vmess | @nofiltering2 | 21'
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
   - IP-CIDR,198.18.0.1/16,DIRECT,no-resolve
