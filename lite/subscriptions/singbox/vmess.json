@@ -108,8 +108,7 @@
                 "URL-TEST",
                 "🇫🇷FR | 🟢 | vmess | @v2ray_outlineir | 0",
                 "🇨🇳CN | 🟢 | vmess | @mftizi | 17",
-                "🇯🇵JP | 🟢 | vmess | @DeamNet_Proxy | 18",
-                "🇮🇳IN | 🟢 | vmess | @DeamNet_Proxy | 19",
+                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 7",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 4",
                 "❔XX | 🟢 | vmess | @yaney_01 | 4",
                 "❔XX | 🟢 | vmess | @yaney_01 | 5",
@@ -122,8 +121,7 @@
             "outbounds": [
                 "🇫🇷FR | 🟢 | vmess | @v2ray_outlineir | 0",
                 "🇨🇳CN | 🟢 | vmess | @mftizi | 17",
-                "🇯🇵JP | 🟢 | vmess | @DeamNet_Proxy | 18",
-                "🇮🇳IN | 🟢 | vmess | @DeamNet_Proxy | 19",
+                "❔XX | 🟢 | vmess | @DeamNet_Proxy | 7",
                 "❔XX | 🟢 | vmess | @oneclickvpnkeys | 4",
                 "❔XX | 🟢 | vmess | @yaney_01 | 4",
                 "❔XX | 🟢 | vmess | @yaney_01 | 5",
@@ -184,11 +182,11 @@
             }
         },
         {
-            "tag": "🇯🇵JP | 🟢 | vmess | @DeamNet_Proxy | 18",
+            "tag": "❔XX | 🟢 | vmess | @DeamNet_Proxy | 7",
             "type": "vmess",
-            "server": "168.138.43.75",
-            "server_port": 80,
-            "uuid": "11c3627f-31e8-4695-dfbd-34076e2f1f5d",
+            "server": "172.66.203.67",
+            "server_port": 443,
+            "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
             "security": "auto",
             "alter_id": 0,
             "global_padding": false,
@@ -199,35 +197,21 @@
                 "protocol": "smux",
                 "max_streams": 32
             },
-            "transport": {
-                "type": "ws",
-                "path": "\/cctv13.m3u8",
-                "headers": {
-                    "Host": "168.138.43.75"
+            "tls": {
+                "enabled": true,
+                "server_name": "vmess.lbw666.dpdns.org",
+                "insecure": true,
+                "disable_sni": false,
+                "utls": {
+                    "enabled": true,
+                    "fingerprint": "chrome"
                 }
-            }
-        },
-        {
-            "tag": "🇮🇳IN | 🟢 | vmess | @DeamNet_Proxy | 19",
-            "type": "vmess",
-            "server": "152.67.8.205",
-            "server_port": 80,
-            "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-            "security": "auto",
-            "alter_id": 0,
-            "global_padding": false,
-            "authenticated_length": true,
-            "packet_encoding": "",
-            "multiplex": {
-                "enabled": false,
-                "protocol": "smux",
-                "max_streams": 32
             },
             "transport": {
                 "type": "ws",
-                "path": "\/",
+                "path": "\/ws",
                 "headers": {
-                    "Host": "152.67.8.205"
+                    "Host": "vmess.lbw666.dpdns.org"
                 }
             }
         },
