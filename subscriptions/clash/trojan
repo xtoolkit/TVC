@@ -118,8 +118,10 @@ dns:
     - "https://8.8.4.4/dns-query"
 
 proxies:
-  - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 0","type":"trojan","server":"171.22.114.64","port":8443,"udp":false,"password":"0c075281-23c1-4e73-b52f-86e6991a537c","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"k5acb.jtpy.bwj.8g.edush.ccwu.cc"}
-  - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 1","type":"trojan","server":"91.228.155.198","port":8443,"udp":false,"password":"0c075281-23c1-4e73-b52f-86e6991a537c","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"62edj.njxo.xha.6a.10081.cc.cd"}
+  - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 0","type":"trojan","server":"159.69.245.32","port":443,"udp":false,"password":"0c075281-23c1-4e73-b52f-86e6991a537c","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"gp3ws.wqky.2ap.ks.10081.cc.cd"}
+  - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 1","type":"trojan","server":"171.22.114.64","port":8443,"udp":false,"password":"0c075281-23c1-4e73-b52f-86e6991a537c","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"k5acb.jtpy.bwj.8g.edush.ccwu.cc"}
+  - {"name":"❔XX | 🔴 | trojan | @oneclickvpnkeys | 2","type":"trojan","server":"91.228.155.198","port":8443,"udp":false,"password":"0c075281-23c1-4e73-b52f-86e6991a537c","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"62edj.njxo.xha.6a.10081.cc.cd"}
+  - {"name":"🚩CF | 🟢 | trojan | @ConfigsHUB | 1","type":"trojan","server":"104.16.72.101","port":443,"udp":false,"password":"6c862415-30d2-4813-8e49-42e99a0bd415","skip-cert-verify":false,"network":"tcp","client-fingerprint":"chrome","sni":"space.byu.id.yxls.eu.cc"}
 proxy-groups:
   - name: MANUAL
     type: select
@@ -128,6 +130,8 @@ proxy-groups:
       - FALLBACK
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 0'
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 1'
+      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 2'
+      - '🚩CF | 🟢 | trojan | @ConfigsHUB | 1'
   - name: URL-TEST
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -136,6 +140,8 @@ proxy-groups:
     proxies:
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 0'
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 1'
+      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 2'
+      - '🚩CF | 🟢 | trojan | @ConfigsHUB | 1'
   - name: FALLBACK
     type: fallback
     url: http://www.gstatic.com/generate_204
@@ -143,6 +149,8 @@ proxy-groups:
     proxies:
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 0'
       - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 1'
+      - '❔XX | 🔴 | trojan | @oneclickvpnkeys | 2'
+      - '🚩CF | 🟢 | trojan | @ConfigsHUB | 1'
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
   - IP-CIDR,198.18.0.1/16,DIRECT,no-resolve

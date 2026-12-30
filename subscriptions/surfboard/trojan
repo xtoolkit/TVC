@@ -11,12 +11,14 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-❔XX | 🔴 | trojan | @oneclickvpnkeys | 0 = trojan, 171.22.114.64, 8443, password = 0c075281-23c1-4e73-b52f-86e6991a537c, udp-delay = true, skip-cert-verify = false, sni = k5acb.jtpy.bwj.8g.edush.ccwu.cc, ws = false
-❔XX | 🔴 | trojan | @oneclickvpnkeys | 1 = trojan, 91.228.155.198, 8443, password = 0c075281-23c1-4e73-b52f-86e6991a537c, udp-delay = true, skip-cert-verify = false, sni = 62edj.njxo.xha.6a.10081.cc.cd, ws = false
+❔XX | 🔴 | trojan | @oneclickvpnkeys | 0 = trojan, 159.69.245.32, 443, password = 0c075281-23c1-4e73-b52f-86e6991a537c, udp-delay = true, skip-cert-verify = false, sni = gp3ws.wqky.2ap.ks.10081.cc.cd, ws = false
+❔XX | 🔴 | trojan | @oneclickvpnkeys | 1 = trojan, 171.22.114.64, 8443, password = 0c075281-23c1-4e73-b52f-86e6991a537c, udp-delay = true, skip-cert-verify = false, sni = k5acb.jtpy.bwj.8g.edush.ccwu.cc, ws = false
+❔XX | 🔴 | trojan | @oneclickvpnkeys | 2 = trojan, 91.228.155.198, 8443, password = 0c075281-23c1-4e73-b52f-86e6991a537c, udp-delay = true, skip-cert-verify = false, sni = 62edj.njxo.xha.6a.10081.cc.cd, ws = false
+🚩CF | 🟢 | trojan | @ConfigsHUB | 1 = trojan, 104.16.72.101, 443, password = 6c862415-30d2-4813-8e49-42e99a0bd415, udp-delay = true, skip-cert-verify = false, sni = space.byu.id.yxls.eu.cc, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @oneclickvpnkeys | 0,❔XX | 🔴 | trojan | @oneclickvpnkeys | 1
-URL-TEST = url-test,❔XX | 🔴 | trojan | @oneclickvpnkeys | 0,❔XX | 🔴 | trojan | @oneclickvpnkeys | 1
-FALLBACK = fallback,❔XX | 🔴 | trojan | @oneclickvpnkeys | 0,❔XX | 🔴 | trojan | @oneclickvpnkeys | 1
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @oneclickvpnkeys | 0,❔XX | 🔴 | trojan | @oneclickvpnkeys | 1,❔XX | 🔴 | trojan | @oneclickvpnkeys | 2,🚩CF | 🟢 | trojan | @ConfigsHUB | 1
+URL-TEST = url-test,❔XX | 🔴 | trojan | @oneclickvpnkeys | 0,❔XX | 🔴 | trojan | @oneclickvpnkeys | 1,❔XX | 🔴 | trojan | @oneclickvpnkeys | 2,🚩CF | 🟢 | trojan | @ConfigsHUB | 1
+FALLBACK = fallback,❔XX | 🔴 | trojan | @oneclickvpnkeys | 0,❔XX | 🔴 | trojan | @oneclickvpnkeys | 1,❔XX | 🔴 | trojan | @oneclickvpnkeys | 2,🚩CF | 🟢 | trojan | @ConfigsHUB | 1
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL

@@ -106,18 +106,20 @@
             "type": "selector",
             "outbounds": [
                 "URL-TEST",
-                "❔XX | 🟢 | ss | @VmessProtocol | 4",
-                "❔XX | 🟢 | ss | @VmessProtocol | 8",
-                "❔XX | 🟢 | ss | @VmessProtocol | 9"
+                "❔XX | 🟢 | ss | @DeamNet_Proxy | 14",
+                "❔XX | 🟢 | ss | @VmessProtocol | 5",
+                "❔XX | 🟢 | ss | @VmessProtocol | 9",
+                "❔XX | 🟢 | ss | @VmessProtocol | 10"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
             "outbounds": [
-                "❔XX | 🟢 | ss | @VmessProtocol | 4",
-                "❔XX | 🟢 | ss | @VmessProtocol | 8",
-                "❔XX | 🟢 | ss | @VmessProtocol | 9"
+                "❔XX | 🟢 | ss | @DeamNet_Proxy | 14",
+                "❔XX | 🟢 | ss | @VmessProtocol | 5",
+                "❔XX | 🟢 | ss | @VmessProtocol | 9",
+                "❔XX | 🟢 | ss | @VmessProtocol | 10"
             ],
             "url": "https:\/\/www.gstatic.com\/generate_204",
             "interval": "3m",
@@ -140,7 +142,17 @@
             "type": "dns"
         },
         {
-            "tag": "❔XX | 🟢 | ss | @VmessProtocol | 4",
+            "tag": "❔XX | 🟢 | ss | @DeamNet_Proxy | 14",
+            "type": "shadowsocks",
+            "server": "82.38.31.46",
+            "server_port": 8080,
+            "method": "chacha20-ietf-poly1305",
+            "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+            "plugin": "",
+            "plugin_opts": ""
+        },
+        {
+            "tag": "❔XX | 🟢 | ss | @VmessProtocol | 5",
             "type": "shadowsocks",
             "server": "5.57.38.7",
             "server_port": 36131,
@@ -150,7 +162,7 @@
             "plugin_opts": ""
         },
         {
-            "tag": "❔XX | 🟢 | ss | @VmessProtocol | 8",
+            "tag": "❔XX | 🟢 | ss | @VmessProtocol | 9",
             "type": "shadowsocks",
             "server": "169.197.141.174",
             "server_port": 19999,
@@ -160,7 +172,7 @@
             "plugin_opts": ""
         },
         {
-            "tag": "❔XX | 🟢 | ss | @VmessProtocol | 9",
+            "tag": "❔XX | 🟢 | ss | @VmessProtocol | 10",
             "type": "shadowsocks",
             "server": "185.215.132.9",
             "server_port": 19999,
