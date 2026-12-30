@@ -11,12 +11,12 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-❔XX | 🟢 | ss | @VmessProtocol | 6 = ss, 169.197.141.174, 19999, encrypt-method = aes-256-gcm, password = ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-❔XX | 🟢 | ss | @VmessProtocol | 7 = ss, 185.215.132.9, 19999, encrypt-method = aes-256-gcm, password = ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+❔XX | 🟢 | ss | @VmessProtocol | 8 = ss, 169.197.141.174, 19999, encrypt-method = aes-256-gcm, password = ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+❔XX | 🟢 | ss | @VmessProtocol | 9 = ss, 185.215.132.9, 19999, encrypt-method = aes-256-gcm, password = ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | ss | @VmessProtocol | 6,❔XX | 🟢 | ss | @VmessProtocol | 7
-URL-TEST = url-test,❔XX | 🟢 | ss | @VmessProtocol | 6,❔XX | 🟢 | ss | @VmessProtocol | 7
-FALLBACK = fallback,❔XX | 🟢 | ss | @VmessProtocol | 6,❔XX | 🟢 | ss | @VmessProtocol | 7
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | ss | @VmessProtocol | 8,❔XX | 🟢 | ss | @VmessProtocol | 9
+URL-TEST = url-test,❔XX | 🟢 | ss | @VmessProtocol | 8,❔XX | 🟢 | ss | @VmessProtocol | 9
+FALLBACK = fallback,❔XX | 🟢 | ss | @VmessProtocol | 8,❔XX | 🟢 | ss | @VmessProtocol | 9
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
