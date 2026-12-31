@@ -12,12 +12,12 @@ enhanced-mode-by-rule = true
 [Proxy]
 DIRECT = direct
 ❔XX | 🟢 | ss | @DeamNet_Proxy | 14 = ss, 82.38.31.46, 8080, encrypt-method = chacha20-ietf-poly1305, password = oZIoA69Q8yhcQV8ka3Pa3A
-❔XX | 🟢 | ss | @VmessProtocol | 13 = ss, 169.197.141.174, 19999, encrypt-method = aes-256-gcm, password = ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-❔XX | 🟢 | ss | @VmessProtocol | 14 = ss, 185.215.132.9, 19999, encrypt-method = aes-256-gcm, password = ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+❔XX | 🟢 | ss | @VmessProtocol | 14 = ss, 169.197.141.174, 19999, encrypt-method = aes-256-gcm, password = ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+❔XX | 🟢 | ss | @VmessProtocol | 15 = ss, 185.215.132.9, 19999, encrypt-method = aes-256-gcm, password = ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | ss | @DeamNet_Proxy | 14,❔XX | 🟢 | ss | @VmessProtocol | 13,❔XX | 🟢 | ss | @VmessProtocol | 14
-URL-TEST = url-test,❔XX | 🟢 | ss | @DeamNet_Proxy | 14,❔XX | 🟢 | ss | @VmessProtocol | 13,❔XX | 🟢 | ss | @VmessProtocol | 14
-FALLBACK = fallback,❔XX | 🟢 | ss | @DeamNet_Proxy | 14,❔XX | 🟢 | ss | @VmessProtocol | 13,❔XX | 🟢 | ss | @VmessProtocol | 14
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🟢 | ss | @DeamNet_Proxy | 14,❔XX | 🟢 | ss | @VmessProtocol | 14,❔XX | 🟢 | ss | @VmessProtocol | 15
+URL-TEST = url-test,❔XX | 🟢 | ss | @DeamNet_Proxy | 14,❔XX | 🟢 | ss | @VmessProtocol | 14,❔XX | 🟢 | ss | @VmessProtocol | 15
+FALLBACK = fallback,❔XX | 🟢 | ss | @DeamNet_Proxy | 14,❔XX | 🟢 | ss | @VmessProtocol | 14,❔XX | 🟢 | ss | @VmessProtocol | 15
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
