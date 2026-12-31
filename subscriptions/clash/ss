@@ -119,8 +119,8 @@ dns:
 
 proxies:
   - {"name":"❔XX | 🟢 | ss | @DeamNet_Proxy | 14","type":"ss","server":"82.38.31.46","port":8080,"password":"oZIoA69Q8yhcQV8ka3Pa3A","cipher":"chacha20-ietf-poly1305"}
-  - {"name":"❔XX | 🟢 | ss | @VmessProtocol | 10","type":"ss","server":"169.197.141.174","port":19999,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
-  - {"name":"❔XX | 🟢 | ss | @VmessProtocol | 11","type":"ss","server":"185.215.132.9","port":19999,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
+  - {"name":"❔XX | 🟢 | ss | @VmessProtocol | 13","type":"ss","server":"169.197.141.174","port":19999,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
+  - {"name":"❔XX | 🟢 | ss | @VmessProtocol | 14","type":"ss","server":"185.215.132.9","port":19999,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
 proxy-groups:
   - name: MANUAL
     type: select
@@ -128,8 +128,8 @@ proxy-groups:
       - URL-TEST
       - FALLBACK
       - '❔XX | 🟢 | ss | @DeamNet_Proxy | 14'
-      - '❔XX | 🟢 | ss | @VmessProtocol | 10'
-      - '❔XX | 🟢 | ss | @VmessProtocol | 11'
+      - '❔XX | 🟢 | ss | @VmessProtocol | 13'
+      - '❔XX | 🟢 | ss | @VmessProtocol | 14'
   - name: URL-TEST
     type: url-test
     url: http://www.gstatic.com/generate_204
@@ -137,16 +137,16 @@ proxy-groups:
     tolerance: 50
     proxies:
       - '❔XX | 🟢 | ss | @DeamNet_Proxy | 14'
-      - '❔XX | 🟢 | ss | @VmessProtocol | 10'
-      - '❔XX | 🟢 | ss | @VmessProtocol | 11'
+      - '❔XX | 🟢 | ss | @VmessProtocol | 13'
+      - '❔XX | 🟢 | ss | @VmessProtocol | 14'
   - name: FALLBACK
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 60
     proxies:
       - '❔XX | 🟢 | ss | @DeamNet_Proxy | 14'
-      - '❔XX | 🟢 | ss | @VmessProtocol | 10'
-      - '❔XX | 🟢 | ss | @VmessProtocol | 11'
+      - '❔XX | 🟢 | ss | @VmessProtocol | 13'
+      - '❔XX | 🟢 | ss | @VmessProtocol | 14'
 rules:
   - IP-CIDR,127.0.0.1/32,DIRECT,no-resolve
   - IP-CIDR,198.18.0.1/16,DIRECT,no-resolve
