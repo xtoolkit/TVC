@@ -11,13 +11,12 @@ enhanced-mode-by-rule = true
 
 [Proxy]
 DIRECT = direct
-❔XX | 🔴 | trojan | @oneclickvpnkeys | 4 = trojan, 159.69.245.32, 443, password = 0c075281-23c1-4e73-b52f-86e6991a537c, udp-delay = true, skip-cert-verify = false, sni = gp3ws.wqky.2ap.ks.10081.cc.cd, ws = false
-❔XX | 🔴 | trojan | @oneclickvpnkeys | 5 = trojan, 171.22.114.64, 8443, password = 0c075281-23c1-4e73-b52f-86e6991a537c, udp-delay = true, skip-cert-verify = false, sni = k5acb.jtpy.bwj.8g.edush.ccwu.cc, ws = false
-🚩CF | 🟢 | trojan | @ConfigsHUB | 0 = trojan, 172.64.152.23, 443, password = humanity, udp-delay = true, skip-cert-verify = false, sni = www.calmlunch.com, ws = false
+❔XX | 🔴 | trojan | @oneclickvpnkeys | 5 = trojan, 159.69.245.32, 443, password = 0c075281-23c1-4e73-b52f-86e6991a537c, udp-delay = true, skip-cert-verify = false, sni = gp3ws.wqky.2ap.ks.10081.cc.cd, ws = false
+❔XX | 🔴 | trojan | @oneclickvpnkeys | 6 = trojan, 171.22.114.64, 8443, password = 0c075281-23c1-4e73-b52f-86e6991a537c, udp-delay = true, skip-cert-verify = false, sni = k5acb.jtpy.bwj.8g.edush.ccwu.cc, ws = false
 [Proxy Group]
-MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @oneclickvpnkeys | 4,❔XX | 🔴 | trojan | @oneclickvpnkeys | 5,🚩CF | 🟢 | trojan | @ConfigsHUB | 0
-URL-TEST = url-test,❔XX | 🔴 | trojan | @oneclickvpnkeys | 4,❔XX | 🔴 | trojan | @oneclickvpnkeys | 5,🚩CF | 🟢 | trojan | @ConfigsHUB | 0
-FALLBACK = fallback,❔XX | 🔴 | trojan | @oneclickvpnkeys | 4,❔XX | 🔴 | trojan | @oneclickvpnkeys | 5,🚩CF | 🟢 | trojan | @ConfigsHUB | 0
+MANUAL = select,URL-TEST,FALLBACK,❔XX | 🔴 | trojan | @oneclickvpnkeys | 5,❔XX | 🔴 | trojan | @oneclickvpnkeys | 6
+URL-TEST = url-test,❔XX | 🔴 | trojan | @oneclickvpnkeys | 5,❔XX | 🔴 | trojan | @oneclickvpnkeys | 6
+FALLBACK = fallback,❔XX | 🔴 | trojan | @oneclickvpnkeys | 5,❔XX | 🔴 | trojan | @oneclickvpnkeys | 6
 [Rule]
 GEOIP,IR,DIRECT
 FINAL,MANUAL
