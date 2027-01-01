@@ -105,16 +105,13 @@
             "tag": "proxy",
             "type": "selector",
             "outbounds": [
-                "URL-TEST",
-                "❔XX | 🟢 | ss | @VmessProtocol | 12"
+                "URL-TEST"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
-            "outbounds": [
-                "❔XX | 🟢 | ss | @VmessProtocol | 12"
-            ],
+            "outbounds": [],
             "url": "https:\/\/www.gstatic.com\/generate_204",
             "interval": "3m",
             "tolerance": 50
@@ -134,16 +131,6 @@
         {
             "tag": "dns-out",
             "type": "dns"
-        },
-        {
-            "tag": "❔XX | 🟢 | ss | @VmessProtocol | 12",
-            "type": "shadowsocks",
-            "server": "5.57.38.7",
-            "server_port": 36131,
-            "method": "2022-blake3-aes-256-gcm",
-            "password": "Eu2XRgF2UJIYW8WUxn9Sp5EEgbti2R892LVPenGci2o=",
-            "plugin": "",
-            "plugin_opts": ""
         }
     ],
     "route": {
