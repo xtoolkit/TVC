@@ -105,13 +105,16 @@
             "tag": "proxy",
             "type": "selector",
             "outbounds": [
-                "URL-TEST"
+                "URL-TEST",
+                "🇯🇵JP | 🟢 | ss | @VmessProtocol | 6"
             ]
         },
         {
             "tag": "URL-TEST",
             "type": "urltest",
-            "outbounds": [],
+            "outbounds": [
+                "🇯🇵JP | 🟢 | ss | @VmessProtocol | 6"
+            ],
             "url": "https:\/\/www.gstatic.com\/generate_204",
             "interval": "3m",
             "tolerance": 50
@@ -131,6 +134,16 @@
         {
             "tag": "dns-out",
             "type": "dns"
+        },
+        {
+            "tag": "🇯🇵JP | 🟢 | ss | @VmessProtocol | 6",
+            "type": "shadowsocks",
+            "server": "jp.sth-outline.giize.com",
+            "server_port": 1081,
+            "method": "chacha20-ietf-poly1305",
+            "password": "zfIzZ8ra2qDXGu9LthR1uA",
+            "plugin": "",
+            "plugin_opts": ""
         }
     ],
     "route": {
